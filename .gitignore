@@ -1,0 +1,7 @@
+dist/
+site.tar.gz
+worker/index.js
+.env
+.env.*
+!.env.example
+.openai/
